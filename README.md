@@ -3,7 +3,7 @@
 **Principal Software Engineer · Systems Architecture · Data Platforms**  
 Sydney, Australia · [Portfolio](https://portfolio.absolutemetric.com/)
 
-Over a decade of engineering and architecture experience spanning quantitative software engineering (**Citadel**), enterprise systems architecture (**Lendlease**), and independent technical delivery.
+Over a decade of engineering and architecture experience spanning quantitative software engineering, enterprise systems architecture, and independent technical delivery.
 
 **Certifications:** Microsoft Azure Solutions Architect Expert · Databricks Certified Data Engineer Professional · AWS Certified Solutions Architect Associate
 
