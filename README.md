@@ -1,6 +1,6 @@
 ### Repositories
 
-These repositories are **clean-room reference implementations** demonstrating the core architecture, concurrency, reconciliation, and numerical validation patterns I build in production, structured so the results are independently reproducible.
+These repositories are **clean-room reference implementations** demonstrating the core architecture, concurrency, reconciliation, and numerical validation patterns I build in production.
 
 ---
 
