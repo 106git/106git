@@ -9,9 +9,9 @@ Over a decade of engineering and architecture experience spanning quantitative s
 
 ---
 
-### About These Repositories
+### Repositories
 
-Production client work is delivered under NDA and cannot be published with proprietary code or live data. The repositories below are **clean-room reference implementations** demonstrating the core architecture, concurrency, reconciliation, and numerical validation patterns I build in production—structured so the results are independently reproducible.
+These repositories are **clean-room reference implementations** demonstrating the core architecture, concurrency, reconciliation, and numerical validation patterns I build in production—structured so the results are independently reproducible.
 
 ---
 
